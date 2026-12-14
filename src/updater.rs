@@ -8,10 +8,10 @@ use serde::Deserialize;
 use sha2::{Digest, Sha256};
 
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
-pub const REPO_URL: &str = "https://github.com/juddisjudd/bawkseek";
-pub const RELEASES_URL: &str = "https://github.com/juddisjudd/bawkseek/releases";
-pub const ISSUES_URL: &str = "https://github.com/juddisjudd/bawkseek/issues";
-const LATEST_API: &str = "https://api.github.com/repos/juddisjudd/bawkseek/releases/latest";
+pub const REPO_URL: &str = "https://github.com/sangsom-code/benseek";
+pub const RELEASES_URL: &str = "https://github.com/sangsom-code/benseek/releases";
+pub const ISSUES_URL: &str = "https://github.com/sangsom-code/benseek/issues";
+const LATEST_API: &str = "https://api.github.com/repos/sangsom-code/benseek/releases/latest";
 #[cfg(windows)]
 const ASSET_SUFFIX: &str = "-windows-x64.zip";
 #[cfg(not(windows))]

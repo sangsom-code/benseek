@@ -49,7 +49,7 @@ impl Default for Config {
             dislikes: Vec::new(),
             upnp: true,
             download_limit: 0,
-            check_updates: true,
+            check_updates: false,
             close_to_tray: false,
             library_sort: Sort::Artist,
         }
